@@ -16,35 +16,42 @@ int main(int argc, char *argv[]) {
     
     // switch statement
     switch (random) {
-        // case 0
-            // handle salad
+        // case 0 handle salad
         case 0:
             meal = 9.95;
-        // case 1
-            // handle soup
+            break;
+        // case 1 handle soup
         case 1:
             meal = 4.55;
-
-        // case 2
-            // handle sandwich
+            break;
+        // case 2 handle sandwich
         case 2:
             meal = 13.25;
-
-        // case 3
-            // handle pizza
+            break;
+        // case 3 handle pizza
         case 3:
             meal = 22.35;
-        
+            break;
     }
+
+    // calculate tip
+    tip = (meal/100)*tip;
+    // calculate tax
+    tax = (meal/100)*tax;
+    // calculate total bill
+    float total = meal + tip + tax;
 
     // print meal cost
     printf("Meal Cost: $%.2f\n", meal);
-    // print tax amount
-    printf("Tax: $%.2f\n", tax);
     // print tip amount
     printf("Tip: $%.2f\n", tip);
+    // print tax amount
+    printf("Tax: $%.2f\n", tax);
+    // print total bill
+    printf("Total: $%.2f\n", total);
+    
     // echo tip amount
 
-    // return 0
+    return 0;
 
 }
