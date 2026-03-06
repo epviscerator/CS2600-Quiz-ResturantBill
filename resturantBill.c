@@ -4,6 +4,8 @@
 
 int main(int argc, char *argv[]) {
 
+    float tip = atof(argv[1]);
+    float tax = atof(argv[2]);
     float meal;
 
     // random method, with a range of 1-4
@@ -33,13 +35,14 @@ int main(int argc, char *argv[]) {
         case 3:
             meal = 22.35;
         
-    
     }
 
     // print meal cost
+    printf("Meal Cost: $%.2f\n", meal);
     // print tax amount
+    printf("Tax: $%.2f\n", tax);
     // print tip amount
-
+    printf("Tip: $%.2f\n", tip);
     // echo tip amount
 
     // return 0
