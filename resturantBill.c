@@ -42,15 +42,16 @@ int main(int argc, char *argv[]) {
     float total = meal + tip + tax;
 
     // print meal cost
-    printf("Meal Cost: $%.2f\n", meal);
+    fprintf(stdout, "Meal Cost: $%.2f\n", meal);
     // print tip amount
-    printf("Tip: $%.2f\n", tip);
+    fprintf(stdout, "Tip: $%.2f\n", tip);
     // print tax amount
-    printf("Tax: $%.2f\n", tax);
+    fprintf(stdout, "Tax: $%.2f\n", tax);
     // print total bill
-    printf("Total: $%.2f\n", total);
-    
-    // echo tip amount
+    fprintf(stdout, "Total: $%.2f\n", total);
+
+    // print tip to stderr
+    fprintf(stderr, "Tip: $%.2f\n", tip);
 
     return 0;
 
