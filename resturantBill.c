@@ -1,23 +1,41 @@
-// Libraries
+#include <stdio.h>
+#include <stdlib.h>
+#include <time.h>
 
-// main method
+int main(int argc, char *argv[]) {
+
+    float meal;
 
     // random method, with a range of 1-4
+    srand(time(0));
 
-    // switch statement
-
-    // case 1
-        // handle salad
-
-    // case 2
-        // handle soup
-
-    // case 3
-        // handle sandwich
-
-    // case 4
-        // handle pizza
+    int R = 3;
+    int random = rand() % (R + 1);
     
+    // switch statement
+    switch (random) {
+        // case 0
+            // handle salad
+        case 0:
+            meal = 9.95;
+        // case 1
+            // handle soup
+        case 1:
+            meal = 4.55;
+
+        // case 2
+            // handle sandwich
+        case 2:
+            meal = 13.25;
+
+        // case 3
+            // handle pizza
+        case 3:
+            meal = 22.35;
+        
+    
+    }
+
     // print meal cost
     // print tax amount
     // print tip amount
@@ -25,3 +43,5 @@
     // echo tip amount
 
     // return 0
+
+}
